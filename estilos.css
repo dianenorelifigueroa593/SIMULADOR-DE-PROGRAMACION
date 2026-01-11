@@ -1,0 +1,89 @@
+body {
+    background-color: #f3d1f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+#login {
+    text-align: center;
+    margin-top: 120px;
+}
+
+#login input {
+    padding: 8px;
+    width: 220px;
+}
+
+#login button {
+    padding: 8px 15px;
+    background: #a55eea;
+    color: white;
+    border: none;
+}
+
+#contenido {
+    display: none;
+}
+
+header {
+    background-color: #b388eb;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #9c4dcc;
+    text-align: center;
+    padding: 10px;
+}
+
+nav button {
+    margin: 4px;
+    padding: 8px 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.seccion {
+    display: none;
+    padding: 20px;
+}
+
+#resultado ul {
+    background: #f8e6ff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#glosario {
+    background: #f4fffd;
+    padding: 25px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+#glosario h2 {
+    text-align: center;
+    color: #00695c;
+    margin-bottom: 30px;
+}
+
+.item-glosario {
+    background: #e0f2f1;
+    border-left: 6px solid #26a69a;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.item-glosario h3 {
+    margin: 0 0 8px 0;
+    color: #004d40;
+}
+
+.item-glosario p {
+    margin: 0;
+    color: #333;
+    line-height: 1.6;
+}

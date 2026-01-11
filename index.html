@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulador</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<div id="login">
+    <h2>Simulador de Programación</h2>
+    <p>Ingresa tu nombre para comenzar</p>
+    <input type="text" id="nombre" placeholder="Nombre del estudiante">
+    <button onclick="ingresar()">Ingresar</button>
+    <p id="error"></p>
+</div>
+
+<div id="contenido">
+
+<header>
+    <h1>Simulador de Programación</h1>
+    <h2 id="saludo"></h2>
+    <p id="puntaje">Puntaje: 0 / 40</p>
+</header>
+
+<nav>
+    <button onclick="mostrar('INICIO')">INICIO</button>
+    <button onclick="mostrar('TEORIA')">TEORIA</button>
+    <button onclick="mostrar('JUEGOS')">JUEGOS</button>
+    <button onclick="mostrar('SIMULADOR')">SIMULADOR</button>
+    <button onclick="mostrarResultado()">RESULTADO</button>
+    <button onclick="mostrar('GLOSARIO')">GLOSARIO</button>
+</nav>
+
+<section id="INICIO" class="seccion">
+    <h3>Bienvenido</h3>
+    <p>Este sitio web ha sido creado con el objetivo de ayudar a los estudiantes de 1ro de Bachillerato
+         a reforzar sus conocimientos básicos de programación antes de rendir una evaluación real.
+    </p>
+    <P>
+        A través de este simulador podrás practicar conceptos importantes como el uso de variables, 
+        instrucciones, condiciones y lógica de programación, de una manera interactiva y dinámica.
+    </P>
+    <P>
+        El simulador combina teoría y práctica, permitiéndote aprender de tus errores y mejorar tu 
+        razonamiento paso a paso. No se trata solo de responder preguntas, sino de comprender cómo funciona el código.
+    </P>
+    <P>
+        Te recomendamos leer la sección de Teoría antes de iniciar el Simulador, y al finalizar revisar tu Resultado,
+         donde se te indicará en qué aspectos necesitas mejorar.
+    </P>
+
+    <div style="position: relative; width: 80%; height: 0; padding-top: 56.2500%;
+ padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+ border-radius: 8px; will-change: transform;">
+  <iframe loading="lazy" style="position: absolute; width: 100%; height: 80%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+    src="https://www.canva.com/design/DAG928kqIYU/hJB3akIRY6Pjqsg4I87ZhQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+  </iframe>
+</div>
+<a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAG928kqIYU&#x2F;hJB3akIRY6Pjqsg4I87ZhQ&#x2F;view?utm_content=DAG928kqIYU&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Presentación de proyecto</a> de Diane Figueroa Franco 3ro Info "B"
+
+</section>
+
+<section id="TEORIA" class="seccion">
+    <h1>FUNDAMENTOS DE PROGRAMACIÓN</h1>
+
+    <img src="imagen progracion.png" alt="progracion" width="500" height="300">
+
+    <h2>¿Qué es la programación?</h2>
+    <p>
+        La programación es el proceso mediante el cual se dan instrucciones a una computadora para que realice una tarea
+         específica. Estas instrucciones se escriben utilizando un lenguaje de programación, el cual la computadora puede
+          interpretar y ejecutar.
+    </p>
+    <p>
+        Gracias a la programación se pueden crear páginas web, aplicaciones, videojuegos y sistemas que facilitan actividades 
+        de la vida diaria. En este simulador, la programación se utiliza para resolver problemas sencillos y desarrollar el pensamiento lógico.
+    </p>
+    <h2>¿Qué es un algoritmo?</h2>
+    <p>
+        Un algoritmo es una serie de pasos ordenados y lógicos que se siguen para resolver un problema. <br>
+        En programación, antes de escribir código, es importante pensar en el algoritmo, es decir, qué pasos se deben seguir y en qué orden. <br>
+
+         Ejemplo de algoritmo cotidiano: <br>
+
+           <b> 1.</b> Encender la computadora <br>
+           <b> 2.</b>Abrir el navegador
+           <b> 3.</b>Ingresar a una página web <br>
+
+        Si los pasos no están en el orden correcto, el resultado no será el esperado.
+    </p>
+
+    <h2>Variables</h2>
+    <p>
+        Una variable es un espacio en la memoria de la computadora que sirve para almacenar información que puede cambiar durante
+         la ejecución de un programa.
+    </p>
+    <p>
+        Las variables permiten guardar datos como números, textos o resultados de operaciones. <br>
+        En el simulador, las variables se usan para guardar respuestas, puntajes y decisiones del usuario. <br>
+
+        Ejemplo: <br>
+
+        <img src="variables.jpeg" alt="variables"> <br>
+
+        Las variables ayudan a que el programa sea dinámico y no siempre tenga los mismos valores.
+    </p>
+
+    <h2>Tipos de variables</h2>
+    <p>
+        Los datos que se almacenan en las variables pueden ser de distintos tipos: <br>
+
+        <b>1. </b>Numéricos: números enteros o decimales (10, 25, 3.5) <br>
+
+        <b>2. </b>Texto (cadenas): palabras o frases ("Hola", "Programación") <br>
+
+        <b>3. </b>Booleanos: valores verdaderos o falsos (true / false) <br>
+
+        Reconocer el tipo de dato es importante para evitar errores en el programa. <br>
+    </p>
+    <h2>Instrucciones</h2>
+    <p>
+        Las instrucciones son órdenes que se le dan a la computadora para que realice una acción específica. <br>
+
+        Una de las instrucciones más utilizadas es: <br>
+
+        <img src="instrucciones.jpeg" alt="intrucciones"> <br>
+
+        Esta instrucción sirve para mostrar mensajes en la consola del navegador y es muy útil para comprobar
+        si el programa funciona correctamente. <br>
+
+        En el simulador, las instrucciones se utilizan para validar respuestas y mostrar mensajes al usuario.
+    </p>
+    <h2>Condiciones</h2>
+    <p>
+        Las condiciones permiten que un programa tome decisiones. <br>
+        Se basan en comparaciones que pueden ser verdaderas o falsas. <br>
+
+        Ejemplos de comparaciones: <br>
+        mayor que (>) <br>
+
+        menor que (<) <br>
+
+        mayor o igual que (>=) <br>
+
+        igual que (==) <br>
+
+        Ejemplo: <br>
+
+        <img src="condicciones.jpeg" alt="condicciones"> <br>
+
+        Las condiciones son fundamentales en la programación porque permiten crear programas más inteligentes e interactivos.
+    </p>
+    <h2>Operadores</h2>
+    <p>
+        Los operadores son símbolos que se utilizan para realizar operaciones: <br>
+        <b>Operadores aritméticos:</b><br>
+
+        1. suma <br>
+        2. resta <br>
+        3. multiplicación <br>
+        4. / división <br>
+        <b>Operadores de comparación:</b> <br>
+        6. == igual <br>
+        7. != diferente <br>
+        8. mayor <br>
+        9. < menor <br>
+
+        Estos operadores se usan constantemente en condiciones y cálculos.
+    </p>
+    <h2>Lógica de programación</h2>
+    <p>
+        La lógica de programación es la capacidad de pensar de forma ordenada para resolver problemas. <br>
+        No se trata solo de escribir código, sino de analizar qué se quiere lograr y cómo hacerlo paso a paso. <br>
+
+        Un error común es escribir código sin pensar la lógica, lo que genera fallos en el programa. <br>
+
+        El simulador está diseñado para fortalecer esta lógica mediante preguntas y ejercicios prácticos. 
+    </p>
+    <h2>Errores comunes en programación</h2>
+    <p>
+        Algunos errores frecuentes son: <br>
+
+        1. Escribir mal las instrucciones <br>
+        2. Confundir los signos de comparación <br>
+        3. No leer bien el problema <br>
+        4. No practicar lo suficiente <br>
+
+        Reconocer los errores es parte del aprendizaje y ayuda a mejorar.
+    </p>
+    <h2>Importancia de practicar</h2>
+    <p>
+        La programación no se aprende solo leyendo teoría, sino practicando constantemente. <br>
+        Cada ejercicio realizado ayuda a mejorar la comprensión y la lógica. <br>
+
+        Este simulador te permite equivocarte, aprender de los errores y reforzar los conocimientos antes de una evaluación real. <br>
+    </p>
+
+</section>
+
+<section id="JUEGOS" class="seccion">
+    <h3>A a la Z: Prueba de Programación</h3>
+        <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" 
+        allowfullscreen width="795" height="690" frameborder="0" 
+        src="https://es.educaplay.com/juego/27310005-a_a_la_z_prueba_de_programacion.html"></iframe>
+
+    <h3>Crucigrama</h3>
+    <iframe allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" 
+    allowfullscreen width="795" height="690" frameborder="0" 
+    src="https://es.educaplay.com/juego/27310063-simulador_de_prueba_de_programacion.html"></iframe>
+</section>
+
+<section id="SIMULADOR" class="seccion">
+    <h3>Simulador</h3>
+
+    <h4>Pregunta 1</h4>
+    <p>¿Para qué sirve una variable?</p>
+    <button onclick="respuesta(1,true,this)">Guardar información</button>
+    <button onclick="respuesta(1,false,this)">Apagar la PC</button>
+
+    <h4>Pregunta 2</h4>
+    <p>Completa el código:</p>
+    <pre>_____ ("Hola Mundo");</pre>
+    <input type="text" id="p2">
+    <button onclick="verificarP2()">Verificar</button>
+
+    <h4>Pregunta 3</h4>
+    <p>Selecciona la condición correcta:</p>
+    <select id="p3">
+        <option value="">Selecciona</option>
+        <option value="bien">edad >= 18</option>
+        <option value="mal">edad = 18</option>
+    </select>
+    <button onclick="verificarP3()">Verificar</button>
+
+    <h4>Pregunta 4</h4>
+    <p>console.log sirve para mostrar mensajes</p>
+    <button onclick="vf(true)">Verdadero</button>
+    <button onclick="vf(false)">Falso</button>
+</section>
+
+<section id="resultado" class="seccion">
+    <h3>Resultado final</h3>
+    <p id="mensajeFinal"></p>
+
+    <h4>Aspectos a mejorar:</h4>
+    <ul id="errores"></ul>
+</section>
+
+<section id="GLOSARIO" class="seccion">
+    <h2>Glosario de Programación</h2>
+
+    <div class="item-glosario">
+        <h3>Programación</h3>
+        <p>
+            Proceso mediante el cual se escriben instrucciones para que una computadora
+            realice tareas específicas.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>Algoritmo</h3>
+        <p>
+            Conjunto de pasos ordenados y lógicos que permiten resolver un problema
+            o realizar una tarea.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>Código</h3>
+        <p>
+            Texto escrito en un lenguaje de programación que contiene instrucciones
+            para la computadora.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>Lenguaje de programación</h3>
+        <p>
+            Sistema de reglas y palabras que permite comunicarse con la computadora.
+            Ejemplos: HTML, CSS y JavaScript.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>HTML</h3>
+        <p>
+            Lenguaje que se utiliza para crear la estructura de una página web,
+            como textos, imágenes y enlaces.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>CSS</h3>
+        <p>
+            Lenguaje que permite dar diseño y estilo a una página web, como colores,
+            tamaños y posiciones.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>JavaScript</h3>
+        <p>
+            Lenguaje de programación que permite agregar interactividad a una página web,
+            como botones, alertas y validaciones.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>Variable</h3>
+        <p>
+            Espacio en la memoria donde se guarda información que puede cambiar
+            durante la ejecución de un programa.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>Condición</h3>
+        <p>
+            Estructura que permite tomar decisiones en un programa según se cumpla
+            o no una situación.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>Función</h3>
+        <p>
+            Bloque de código que realiza una tarea específica y puede reutilizarse.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>Error</h3>
+        <p>
+            Problema en el código que impide su correcto funcionamiento.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>Depurar</h3>
+        <p>
+            Proceso de identificar y corregir errores dentro de un programa.
+        </p>
+    </div>
+
+    <div class="item-glosario">
+        <h3>Interfaz</h3>
+        <p>
+            Parte visual de una aplicación que permite la interacción entre el usuario
+            y el sistema.
+        </p>
+    </div>
+</section>
+
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
